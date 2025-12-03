@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yo Gurt University of Rizzma</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f2f7fc;
+            color: #1f2d3b;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            background: #0a3d8f;
+            color: white;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .navbar-title {
+            font-size: 18px;
+            font-weight: bold;
+        }
+        .navbar-links a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: 500;
+        }
+        .navbar-links a:hover {
+            text-decoration: underline;
+        }
+
+        /* BLOOP SECTION */
+        .bloop {
+            background: #0f4fb3;
+            color: white;
+            padding: 90px 20px;
+            text-align: center;
+        }
+        .bloop h1 {
+            margin: 0;
+            font-size: 42px;
+            font-weight: 700;
+        }
+        .bloop p {
+            margin-top: 10px;
+            font-size: 18px;
+            opacity: 0.9;
+        }
+
+        /* ABOUT SECTION */
+        .about-section {
+            padding: 60px 50px;
+            background: #ffffff;
+        }
+        .about-title {
+            text-align: center;
+            font-size: 28px;
+            font-weight: bold;
+            color: #0a3d8f;
+        }
+
+        .about-container {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 30px;
+            gap: 40px;
+        }
+
+        .about-text {
+            flex: 1;
+            font-size: 17px;
+            line-height: 1.6;
+        }
+
+        .about-image {
+            flex: 1;
+        }
+
+        .about-image img {
+            width: 100%;
+            border-radius: 6px;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.15);
+        }
+
+        .read-more {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background: #0a3d8f;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+        }
+        .read-more:hover {
+            background: #083372;
+        }
+
+        @media(max-width:900px) {
+            .about-container {
+                flex-direction: column;
+            }
+    }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <div class="navbar-title">Yo Gurt University of Rizzma</div>
+        <div class="navbar-links">
+            <a href="index.html">Home</a>
+            <a href="calcu.html">Grade Calculator</a>
+            <a href="club.html">Clubs</a>
+        </div>
+    </div>
+
+    <!-- BLOOP SECTION -->
+    <div class="bloop">
+        <h1>Yo Gurt University of Rizzma</h1>
+        <p>Excellence in Education Since 1738</p>
+    </div>
+
+    <!-- ABOUT SECTION -->
+    <div class="about-section">
+        <div class="about-title">About Our School</div>
+
+        <div class="about-container">
+            <div class="about-text">
+                Yo Gurt University of Rizzma is a premier educational institution dedicated to
+                nurturing young minds and preparing them for the challenges of creative craftsmanship.
+                With a rich history spanning over three decades, we take pride in our tradition of academic
+                excellence and innovative learning.
+
+                <br><br>
+                Our state-of-the-art facilities, experienced faculty, and immersive curriculum create an
+                environment where students thrive academically, socially, and emotionally.
+                
+                <br><br>
+                <a href="#" class="read-more">Read More</a>
+            </div>
+
+            <div class="about-image">
+                <img src="https://images.pexels.com/photos/207692/pexels-photo-207692.jpeg?cs=srgb&dl=pexels-pixabay-207692.jpg&fm=jpg">
+            </div>
+        </div>
+    </div>
+    <p class="footer" style="text-align: center;">Erin Gayle Antes | 10 Emerald</p>
+</body>
+</html>
