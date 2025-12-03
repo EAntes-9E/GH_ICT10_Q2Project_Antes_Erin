@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+    <title>GWA Calculator</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f2f7fc;
+            color: #1f2d3b;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            background: #0a3d8f;
+            color: white;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .navbar-title {
+            font-size: 18px;
+            font-weight: bold;
+        }
+        .navbar-links a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: 500;
+        }
+        .navbar-links a:hover {
+            text-decoration: underline;
+        }
+
+        /* PAGE HEADER */
+        #header {
+            background: #0f4fb3;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        #header h1 {
+            margin: 0;
+            font-size: 36px;
+        }
+
+        /* FORM SECTION */
+        .form-section {
+            max-width: 500px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px 40px;
+            border-radius: 8px;
+            box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .form-section label {
+            display: block;
+            font-weight: 600;
+            margin-top: 15px;
+            color: #0a3d8f;
+        }
+
+        .form-section input[type="text"],
+        .form-section input[type="number"] {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 2px solid #b3c7ea;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        .form-section input[type="button"] {
+            background: #0a3d8f;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            margin-top: 25px;
+            width: 100%;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+        .form-section input[type="button"]:hover {
+            background: #083372;
+        }
+
+        #output {
+            margin-top: 20px;
+            font-size: 18px;
+            font-weight: bold;
+            color: #083372;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <div class="navbar-title">Yo Gurt University of Rizzma</div>
+        <div class="navbar-links">
+            <a href="index.html">Home</a>
+            <a href="calcu.html">Grade Calculator</a>
+            <a href="club.html">Clubs</a>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <div id="header">
+        <h1>GWA Calculator</h1>
+    </div>
+
+    <!-- FORM SECTION -->
+    <div class="form-section">
+        <label>First Name:</label>
+        <input id="fname" type="text">
+
+        <label>Last Name:</label>
+        <input id="lname" type="text">
+
+        <label>Science:</label>
+        <input id="science" type="number">
+
+        <label>Math:</label>
+        <input id="math" type="number">
+
+        <label>English:</label>
+        <input id="english" type="number">
+
+        <label>Filipino:</label>
+        <input id="filipino" type="number">
+
+        <label>ICT:</label>
+        <input id="ict" type="number">
+
+        <label>PE:</label>
+        <input id="pe" type="number">
+
+        <input type="button" value="Calculate GWA" py-click="printing_data">
+
+        <div id="output"></div>
+    </div>
+
+    <py-script src="calcu.py"></py-script>
+
+     <p class="footer" style="text-align: center;">Erin Gayle Antes | 10 Emerald</p>
+
+</body>
+</html>
